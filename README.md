@@ -6,15 +6,15 @@ Five detailed prompts for testing Google's Nano Banana 3 image model. Each one g
 
 | # | Test | What it pushes |
 |---|------|----------------|
-| 2 | [Floating weather-bureau diorama](#2-floating-weather-bureau-diorama-3d) | Isometric projection, materials, curved text, novel views |
-| 3 | [Jet engine cutaway](#3-jet-engine-cutaway-3d--engineering-knowledge) | Engineering knowledge, labelled cutaways, exploded views |
-| 4 | [Chess in ice and obsidian](#4-chess-in-ice-and-obsidian-3d--spatial-logic) | Board-state accuracy, refraction, rotating the scene |
-| 5 | ["BANANA" in six materials](#5-banana-in-six-materials-3d-typography) | 3D lettering, reflections, emissive light, melting |
-| 6 | [Chain reaction, frozen mid-action](#6-chain-reaction-frozen-mid-action-3d--cause-and-effect) | Physics, cause and effect, consistency over time |
+| 1 | [Floating weather-bureau diorama](#1-floating-weather-bureau-diorama-3d) | Isometric projection, materials, curved text, novel views |
+| 2 | [Jet engine cutaway](#2-jet-engine-cutaway-3d--engineering-knowledge) | Engineering knowledge, labelled cutaways, exploded views |
+| 3 | [Chess in ice and obsidian](#3-chess-in-ice-and-obsidian-3d--spatial-logic) | Board-state accuracy, refraction, rotating the scene |
+| 4 | ["BANANA" in six materials](#4-banana-in-six-materials-3d-typography) | 3D lettering, reflections, emissive light, melting |
+| 5 | [Chain reaction, frozen mid-action](#5-chain-reaction-frozen-mid-action-3d--cause-and-effect) | Physics, cause and effect, consistency over time |
 
 ---
 
-## 2. Floating weather-bureau diorama (3D)
+## 1. Floating weather-bureau diorama (3D)
 
 ### Main prompt
 
@@ -39,7 +39,7 @@ LIGHTING: One warm key light from the upper left, a cool blue rim light from the
 No other text, no watermark.
 ```
 
-![Prompt 2 main result: floating weather-bureau diorama](images/02-diorama/step-01-main.png)
+![Prompt 1 main result: floating weather-bureau diorama](images/01-diorama/step-01-main.png)
 
 ### 3D edits (one turn each)
 
@@ -84,7 +84,7 @@ No other text, no watermark.
 
 ---
 
-## 3. Jet engine cutaway (3D + engineering knowledge)
+## 2. Jet engine cutaway (3D + engineering knowledge)
 
 ```
 A museum-quality 3D render of a high-bypass turbofan jet engine on a matte black display stand in a dark studio, 16:9. Three-quarter view from the front left, slightly above. The top front quarter of the engine casing is cut away to reveal the inside along its full length.
@@ -98,7 +98,7 @@ Materials: titanium fan blades with a faint blue-purple heat tint, polished nick
 Studio lighting: a large soft light from above, and a thin rim light tracing the outline of the engine.
 ```
 
-![Prompt 3 main result: jet engine cutaway](images/03-jet-engine/step-01-main.png)
+![Prompt 2 main result: jet engine cutaway](images/02-jet-engine/step-01-main.png)
 
 **Follow-ups:**
 
@@ -113,7 +113,7 @@ Show the engine from directly behind, looking into the exhaust nozzle.
 
 ---
 
-## 4. Chess in ice and obsidian (3D + spatial logic)
+## 3. Chess in ice and obsidian (3D + spatial logic)
 
 ```
 A photorealistic 3D render of a chess game in progress, 3:2. Low three-quarter angle from White's side, macro lens, shallow depth of field focused on the center of the board.
@@ -125,7 +125,7 @@ Materials: the White pieces are carved from clear ice and starting to melt, with
 The board rests on deep green velvet. A single warm window light comes from the left, and light shining through the ice pieces throws faint caustic patterns onto the board.
 ```
 
-![Prompt 4 main result: chess in ice and obsidian](images/04-chess/step-01-main.png)
+![Prompt 3 main result: chess in ice and obsidian](images/03-chess/step-01-main.png)
 
 **Follow-ups:**
 
@@ -140,7 +140,7 @@ Close-up macro of the White bishop on b5.
 
 ---
 
-## 5. "BANANA" in six materials (3D typography)
+## 4. "BANANA" in six materials (3D typography)
 
 ```
 A studio 3D render, 16:9, of the word "BANANA" as six large chunky letters standing upright in a row on a seamless pale grey studio backdrop that curves up behind them. Every letter is made of a different material:
@@ -155,7 +155,7 @@ A: wood overgrown with moss, with a tiny red-capped mushroom sprouting from the 
 A single small real banana lies on its side in front of the last letter, for scale. Three-point studio lighting. The pink neon glow should spill onto the ice and the floor next to it. Soft contact shadows under every letter.
 ```
 
-![Prompt 5 main result: BANANA in six materials](images/05-banana/step-01-main.png)
+![Prompt 4 main result: BANANA in six materials](images/04-banana/step-01-main.png)
 
 **Follow-ups:**
 
@@ -170,7 +170,7 @@ Change the knitted N to #00BFA6 and remake all six letters in a rounded, heavy g
 
 ---
 
-## 6. Chain reaction, frozen mid-action (3D + cause and effect)
+## 5. Chain reaction, frozen mid-action (3D + cause and effect)
 
 ```
 A photorealistic 3D render, 16:9, of a chain-reaction contraption on an old wooden desk, frozen at one exact moment. Side-on three-quarter view, warm afternoon light from a window on the right, fine dust floating in the light.
@@ -185,7 +185,7 @@ From left to right:
 Every object casts a consistent shadow to the left. Nothing floats; every contact point is visible.
 ```
 
-![Prompt 6 main result: chain reaction frozen mid-action](images/06-chain-reaction/step-01-main.png)
+![Prompt 5 main result: chain reaction frozen mid-action](images/05-chain-reaction/step-01-main.png)
 
 **Follow-ups:**
 
