@@ -1,91 +1,16 @@
 # Nano Banana 3 stress-test prompts 🍌
 
-Six detailed prompts for testing Google's Nano Banana 3 image model. Each one goes after something image models usually get wrong: legible text in several scripts, exact counts, reflections, true 3D geometry, real-world knowledge, and edits that leave the rest of the image untouched.
+Five detailed prompts for testing Google's Nano Banana 3 image model. Each one goes after something image models usually get wrong: legible text in several scripts, exact counts, reflections, true 3D geometry, real-world knowledge, and edits that leave the rest of the image untouched.
 
 **How to use:** paste the main prompt to get the first image. Then send the follow-up edits **one turn at a time** on that image. Each test ends with a list of things to check.
 
 | # | Test | What it pushes |
 |---|------|----------------|
-| 1 | [Midnight chai stall](#1-midnight-chai-stall-photoreal--a-9-step-edit-chain) | Multilingual text, clocks, counting, mirrored reflections, multi-turn edits |
 | 2 | [Floating weather-bureau diorama](#2-floating-weather-bureau-diorama-3d) | Isometric projection, materials, curved text, novel views |
 | 3 | [Jet engine cutaway](#3-jet-engine-cutaway-3d--engineering-knowledge) | Engineering knowledge, labelled cutaways, exploded views |
 | 4 | [Chess in ice and obsidian](#4-chess-in-ice-and-obsidian-3d--spatial-logic) | Board-state accuracy, refraction, rotating the scene |
 | 5 | ["BANANA" in six materials](#5-banana-in-six-materials-3d-typography) | 3D lettering, reflections, emissive light, melting |
 | 6 | [Chain reaction, frozen mid-action](#6-chain-reaction-frozen-mid-action-3d--cause-and-effect) | Physics, cause and effect, consistency over time |
-
----
-
-## 1. Midnight chai stall (photoreal + a 9-step edit chain)
-
-### Main prompt
-
-```
-A cinematic, photorealistic photograph, 3:2, taken at exactly 11:47 PM during light monsoon rain in Kolkata, India. 35mm lens at eye level, f/2.0, shallow depth of field, focus on the tea stall in the middle ground. In the background, the steel cantilever truss of Howrah Bridge glows sodium-orange, half-veiled by mist rising off the Hooghly River.
-
-THE STALL: A narrow wooden chai stall with a corrugated tin roof; rainwater drips off its edge in visible strands. Above it hangs a hand-painted signboard, solid #E4572E background with cream #F5E6C8 lettering, on three lines:
-  Line 1 (bold serif, English): "BHANU'S MIDNIGHT CHAI"
-  Line 2 (Bengali script): "ভানুর মাঝরাতের চা"
-  Line 3 (small English): "Est. 1987 · Open till the last tram"
-To the right of the sign, a small neon tube sign glowing #00E5FF reads "OPEN".
-
-MENU: A black chalkboard leaning against the counter, handwritten in white chalk, exactly these six lines, with dotted leaders and prices right-aligned:
-  Masala Chai ........ ₹20
-  Ginger Lemon Tea ... ₹25
-  Kulhad Coffee ...... ₹30
-  Egg Roll ........... ₹60
-  Mughlai Paratha .... ₹90
-  Rain Special ....... ask!
-
-COUNTER: Exactly seven unglazed terracotta kulhads stacked in two rows (four on the bottom, three on top). A dented brass kettle on a blue-flame kerosene stove, steam curling up and catching the cyan neon. A folded newspaper with the headline "MONSOON TO STAY THROUGH THE WEEKEND". A round wall clock above the counter showing 11:47.
-
-THREE PEOPLE (keep them distinct, they will be reused):
-1. Bhanu, behind the counter on the left: a man around 60, white stubble, thick black-framed glasses, cream sleeveless vest. He pours tea from a height in one long unbroken arc from the kettle into a kulhad. Both hands visible, five fingers each.
-2. Center-right, under a black umbrella: a woman in her late 20s, short curly hair, mustard-yellow raincoat #F2B134, round gold hoop earrings. She holds a kulhad in her LEFT hand and a phone in her RIGHT hand, screen facing the camera, showing a map with a blue route line.
-3. Frame left: a delivery rider in his 30s sitting sideways on a parked red bicycle, wearing a clear plastic poncho over a green T-shirt, eating an egg roll wrapped in newspaper.
-Also: a ginger street cat sitting dry under the counter, its eyes catching the light.
-
-LIGHT & PHYSICS: Three light sources (warm tungsten bulb inside the stall, cyan neon, orange bridge lights), each tinting only the wet surfaces it could actually reach. Rain streaks visible only where backlit. Wet cobblestones with puddles that reflect the signboard and the neon "OPEN" correctly mirrored. Steam and breath vapour in the cool air.
-
-STYLE: Shot on film, subtle grain, natural color. No text other than what's specified. No watermarks or logos.
-```
-
-### Edit chain (one turn each)
-
-```
-2. Select only the woman's raincoat and recolor it to exactly #6A4C93. Her reflection in the puddle should update to match. Nothing else in the image may change.
-```
-```
-3. Restyle the signboard's English line in the font Playfair Display Black. Then translate the chalkboard menu into Hindi (Devanagari), keeping the prices, dotted leaders, chalk texture and layout identical.
-```
-```
-4. Split this image into layers: background (sky, river, bridge), the stall, each person and the cat on separate layers, and all text on its own layer. Then show me the background layer alone.
-```
-```
-5. Move the delivery rider and his bicycle from frame left to frame right, beside the woman. Relight them so the cyan neon now falls on their left side, and update their shadows and puddle reflections.
-```
-```
-6. Extract the ginger cat as a die-cut sticker on a transparent background with a thin white outline.
-```
-```
-7. Same scene, same people, same camera position, but it's now 6:10 AM. The rain has stopped, there's pale blue dawn light, and Bhanu is pulling down the shutter. The clock reads 6:10.
-```
-```
-8. Put Bhanu, the woman and the delivery rider together inside a vintage Kolkata tram in the morning, 9:16 vertical, sharing one newspaper. Faces, glasses, earrings and clothing must match the first image exactly.
-```
-```
-9. Upscale the original image to 8K.
-```
-
-### What to check
-
-- **Text:** every character in the English, the Bengali and (after step 3) the Hindi. Prices line up; the mirrored "OPEN" in the puddle is actually reversed.
-- **Classic weak spots:** the clock shows 11:47, there are exactly seven kulhads in four plus three, five fingers on each hand, and the phone is in her right hand.
-- **World knowledge:** Howrah Bridge is a steel cantilever truss with no cables. Cables fanning down from tall towers means the model drew Vidyasagar Setu instead.
-- **Edits staying in place:** compare before and after for steps 2 and 5 in any image-diff tool. Changes should stay inside the edited area, apart from reflections and shadows that should move with it.
-- **Layers:** in step 4, check that the cobblestones and stall continue believably behind the people.
-- **Exact colors:** use an eyedropper on the raincoat and signboard and compare with the hex codes.
-- **Transparency:** download the step 6 sticker as a PNG and drop it on a dark background. Look for a halo or a fake checkerboard.
-- **Same faces:** put the step 8 tram image next to the first one and compare all three people.
 
 ---
 
